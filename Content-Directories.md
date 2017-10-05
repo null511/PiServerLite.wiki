@@ -1,0 +1,1 @@
+PiServerLite supports serving content directly from the file system. 
