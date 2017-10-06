@@ -1,4 +1,4 @@
-Conditional blocks can be used through the '#if' tag. Nesting of multiple conditional blocks is not currently supported, but in progress.
+Conditional blocks can be used through the `#if` tag. Nesting of multiple conditional blocks is not currently supported, but in progress.
 
 ```html
 <div class="welcome">
