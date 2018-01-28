@@ -1,8 +1,10 @@
-**Setup**  
- - [[Writing your Server]]  
- - [[Starting your Server]]  
+- [[Home]]
 
-**Views**  
- - [[Master Views]]  
- - [[Conditional Blocks]]  
- - [[Each Blocks]]  
+**Setup**
+ - [[Writing your Server]]
+ - [[Starting your Server]]
+
+**Views**
+ - [[Master Views]]
+ - [[Conditional Blocks]]
+ - [[Each Blocks]]
