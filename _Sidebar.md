@@ -1,8 +1,8 @@
-Setup  
- - [[Writing your Server]]
- - [[Starting your Server]]
+**Setup**  
+ - [[Writing your Server]]  
+ - [[Starting your Server]]  
 
-Views  
- - [[Master Views]]
- - [[Conditional Blocks]]
- - [[Each Blocks]]
+**Views**  
+ - [[Master Views]]  
+ - [[Conditional Blocks]]  
+ - [[Each Blocks]]  
