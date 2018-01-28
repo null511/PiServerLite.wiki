@@ -1,5 +1,3 @@
-Welcome to the PiServerLite wiki!
-
 ## Introduction
 This is a small project intended for easily adding HTTP-based interfaces or API support to Raspberry Pi applications, without implementing a full server stack. Its design is based on concepts from Razor, NancyFx, and Moustache templating; capable of rendering the same bootstrap views Visual Studio promotes.
 
@@ -13,9 +11,3 @@ This is a small project intended for easily adding HTTP-based interfaces or API 
    + Supports complex variable paths.
    + Supports nesting of multiple conditions and iterators.
 
-## Usage
- - [[Writing your Server]]
- - [[Starting your Server]]
- - [[Master Views]]
- - [[Conditional Blocks]]
- - [[Each Blocks]]
