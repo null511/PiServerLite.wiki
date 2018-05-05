@@ -5,7 +5,7 @@
  - [[Starting your Server]]
 
 **Views**
- - [[variables]]
+ - [[Variables]]
  - [[Master Views]]
  - [[Conditional Blocks]]
  - [[Each Blocks]]
