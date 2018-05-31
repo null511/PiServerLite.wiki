@@ -5,7 +5,7 @@ Master.html
 ```html
 <body>
     ...
-    {{master-content}}
+    {{$master-content}}
     ...
 </body>
 ```
@@ -13,6 +13,7 @@ Master.html
 -----
 Index.html
 ```html
+{{#master Master.html}}
 <div class="jumbotron">
     <h2>Hello World!</h2>
 </div>
