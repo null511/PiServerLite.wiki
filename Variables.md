@@ -17,3 +17,4 @@ View
 A few special prefixes have also been defined to manipulate the printed value.
 
 - `&` Performs URL encoding of the value.
+- `$` Prevents the value from being HTML encoded.
