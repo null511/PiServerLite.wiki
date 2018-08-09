@@ -10,4 +10,4 @@ This is a small project intended for easily adding HTTP-based interfaces or API 
    + Supports *if*, *each*
    + Supports complex variable paths.
    + Supports nesting of multiple conditions and iterators.
-
+ - Attribute-based pre/post filtering of HTTP methods.
